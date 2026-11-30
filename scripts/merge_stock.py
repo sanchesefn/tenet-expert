@@ -40,6 +40,25 @@ def normalize_t7_color(car):
     return car
 
 
+def normalize_salon(car):
+    """Keep Logicstars interior colour. Black/Brown and Russian чёрный/черный/коричневый, any case."""
+    if not isinstance(car, dict) or "salon" not in car:
+        return car
+    raw = car.get("salon")
+    if raw is None:
+        return car
+    s = str(raw).strip().lower().replace("ё", "е")
+    if not s:
+        return car
+    if "коричн" in s or "brown" in s or "korich" in s:
+        car["salon"] = "Brown"
+    elif "черн" in s or s == "black":
+        car["salon"] = "Black"
+    else:
+        car["salon"] = str(raw).strip()
+    return car
+
+
 def main():
     pretty = "--pretty" in sys.argv[1:]
     cars, seen, upd, dealer = [], set(), "", "ООО «ЭКСПЕРТ АВТО САМАРА»"
@@ -52,6 +71,7 @@ def main():
             if v and v not in seen:
                 seen.add(v)
                 normalize_t7_color(c)
+                normalize_salon(c)
                 cars.append(c)
     if len(cars) < 40:
         raise SystemExit(f"too few cars: {len(cars)}")
