@@ -93,8 +93,8 @@
       return pangoBetter(trimPrice, bg);
     }
 
-    /* TENET_BG_START 19.11.2026: аналог спеца до 30.11.2026 включительно, Europe/Samara. С 01.12.2026 termsBgActive()=false. */
-    const TERMS_BG_UNTIL = "2026-11-30";
+    /* TENET_BG_START 19.11.2026: аналог спеца до 31.12.2026 включительно, Europe/Samara. С 01.01.2027 termsBgActive()=false. */
+    const TERMS_BG_UNTIL = "2026-12-31";
     const TERMS_BG = [
       {model:"T7",trim:"Прайм 2WD",price:"2 550 нал, 2 450 ТИ"},
       {model:"T7",trim:"Актив 4WD",price:"2 700 нал, 2 600 ТИ"},
@@ -120,7 +120,7 @@
       tt9u7:{cash:3900000,ti:3700000}
     };
     function termsBgActive(){
-      /* Until 2026-11-30 inclusive, Europe/Samara (UTC+4, no DST). */
+      /* Until 2026-12-31 inclusive, Europe/Samara (UTC+4, no DST). */
       try{
         const ymd=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Samara",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
         return ymd<=TERMS_BG_UNTIL;
