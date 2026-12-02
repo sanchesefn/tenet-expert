@@ -215,9 +215,10 @@
         ctx.fillText(ln, i===0?L+firstIndent:L, y);
         y+=36;
       });
-      y+=8;
+      y+=36;
       ctx.font="700 28px Tinos, 'Times New Roman', Times, serif";
-      ctx.fillText(draft.carLine, L, y); y+=44;
+      ctx.fillText(draft.carLine, L, y); y+=36;
+      y+=36;
       ctx.font="400 28px Tinos, 'Times New Roman', Times, serif";
       const body2="ООО «ЭКСПЕРТ АВТО САМАРА» обязуется оплатить вышеуказанные а/м до "+draft.payBy+" и гарантирует передачу перечисленных а/м конечным покупателям только после проведения сервисных мероприятий и авторизации ЭПТС в системе электронных паспортов.";
       eptsWrap(ctx, body2, maxW).forEach(ln=>{ ctx.fillText(ln, L, y); y+=36; });
