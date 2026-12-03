@@ -43,7 +43,7 @@
       const useDcTi=useTi && kmVal("kmUseDcTi", false);
       const useDcCr=useLoan && kmVal("kmUseDcCr", false);
       const dcTi=useDcTi?kmVal("kmDcTi", typeof KM_DC_DEF==="number"?KM_DC_DEF:100000):0;
-      const addons=kmVal("kmDo", 70000);
+      const addons=kmVal("kmDo", 130000);
       let casco=0, card=0, pack=0;
       if(useLoan){
         pack=kmVal("kmPack", 150000);
@@ -86,7 +86,7 @@
       const _pgTrim=(typeof pangoOf==="function")?pangoOf(m.id):null;
       if(_pgTrim && !useLoan) pack=150000;
       const extras=(useLoan||_pgTrim)?(addons+(pack||0)+fee):0;
-      const finDelta=(addons-70000)+((useLoan||_pgTrim)?((pack||0)-150000):0);
+      const finDelta=(addons-130000)+((useLoan||_pgTrim)?((pack||0)-150000):0);
       const months=kmVal("cMonths", 60);
       const _down=kmDownRead(price, fresh);
       const downMode=_down.downMode;

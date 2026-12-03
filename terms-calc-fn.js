@@ -453,9 +453,9 @@
       const MPT_EXTRA=200000;
       const downMptShow=down;
       const downMptCar=Math.max(0, downMptShow-MPT_EXTRA);
-      const addons=typeof kmVal==="function"?kmVal("kmDo", 70000):70000;
+      const addons=typeof kmVal==="function"?kmVal("kmDo", 130000):130000;
       const pack=typeof kmVal==="function"?kmVal("kmPack", 150000):150000;
-      const finDelta=(addons-70000)+(pack-150000);
+      const finDelta=(addons-130000)+(pack-150000);
       const creditMpt=Math.max(0, priceMpt-downMptCar+finDelta);
       const mptTerm=Math.min(Math.max(1, months), 84);
       const payMpt=typeof calcPay==="function"?calcPay(priceMpt+finDelta, downMptCar, mptTerm, 19.2):0;
@@ -895,7 +895,7 @@
       const useDcTi=useTi && kmVal("kmUseDcTi", false);
       const useDcCr=useLoan && kmVal("kmUseDcCr", false);
       const dcTi=useDcTi?kmVal("kmDcTi", typeof KM_DC_DEF==="number"?KM_DC_DEF:100000):0;
-      const addons=kmVal("kmDo", 70000);
+      const addons=kmVal("kmDo", 130000);
       let casco=0, card=0, pack=0;
       if(useLoan){
         pack=kmVal("kmPack", 150000);
@@ -938,7 +938,7 @@
       const _pgTrim=(typeof pangoOf==="function")?pangoOf(m.id):null;
       if(_pgTrim && !useLoan) pack=150000;
       const extras=(useLoan||_pgTrim)?(addons+(pack||0)+fee):0;
-      const finDelta=(addons-70000)+((useLoan||_pgTrim)?((pack||0)-150000):0);
+      const finDelta=(addons-130000)+((useLoan||_pgTrim)?((pack||0)-150000):0);
       const downMode=kmStr("cDownMode","pct");
       const months=kmVal("cMonths", 60);
       let downPct=kmVal("cDownPct", 20);
