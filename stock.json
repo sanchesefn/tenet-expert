@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 17:08 MSK",
+  "updated": "11.12.2026 17:04 MSK",
   "dealer": "ООО «ЭКСПЕРТ АВТО САМАРА»",
   "cars": [
     {
@@ -485,7 +485,8 @@
       "status": "in",
       "note": "В салоне · с 19.10.2026",
       "rrc": 4299000,
-      "salon": "Black"
+      "salon": "Black",
+      "reserved": true
     },
     {
       "vin": "EDXDC24B5TG041704",
@@ -508,18 +509,6 @@
       "status": "in",
       "note": "В салоне · с 23.10.2026",
       "rrc": 4449000,
-      "spec": true,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDEHD24B8TE106287",
-      "model": "t9",
-      "name": "T9",
-      "trim": "Ультра 4WD",
-      "color": "Тёмно-зелёный",
-      "status": "in",
-      "note": "В салоне · с 26.10.2026",
-      "rrc": 4299000,
       "spec": true,
       "salon": "Black"
     },
@@ -761,8 +750,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3210000,
       "salon": "Brown",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEFD32B7TE151964",
@@ -786,8 +775,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3210000,
       "salon": "Brown",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEFB32B2TE153174",
@@ -811,8 +800,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3005000,
       "salon": "Black",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEFB32B2TE153210",
@@ -824,8 +813,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3005000,
       "salon": "Black",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEFB32B7TE153235",
@@ -873,8 +862,8 @@
       "note": "В салоне · с 27.11.2026",
       "rrc": 3005000,
       "salon": "Black",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEHD24B0TE125271",
@@ -978,7 +967,8 @@
       "status": "in",
       "note": "В салоне · с 30.11.2026",
       "rrc": 2670000,
-      "salon": "Black"
+      "salon": "Black",
+      "reserved": true
     },
     {
       "vin": "EDXGD34B8TE150394",
@@ -1241,17 +1231,6 @@
       "salon": "Black"
     },
     {
-      "vin": "EDEFB32B3TE164152",
-      "model": "t7",
-      "name": "T7",
-      "trim": "Прайм",
-      "color": "Серый",
-      "status": "way",
-      "note": "Калуга / не отгружен",
-      "rrc": 3005000,
-      "salon": "Black"
-    },
-    {
       "vin": "EDXGD34B2TE153050",
       "model": "t8",
       "name": "T8",
@@ -1261,6 +1240,71 @@
       "note": "Домодедово / не отгружен",
       "rrc": 3885000,
       "salon": "Brown"
+    },
+    {
+      "vin": "EDEHD24B5TE093479",
+      "model": "t9",
+      "name": "T9",
+      "trim": "Ультра 4WD",
+      "color": "Белый",
+      "status": "way",
+      "note": "Акулово / не отгружен",
+      "rrc": 4299000,
+      "salon": "Black"
+    },
+    {
+      "vin": "EDXGB32B9TE155564",
+      "model": "t8",
+      "name": "T8",
+      "trim": "Прайм 5 мест 2WD",
+      "color": "Тёмно-зелёный",
+      "status": "way",
+      "note": "Акулово / не отгружен",
+      "rrc": 3299000,
+      "salon": "Black"
+    },
+    {
+      "vin": "EDELB31B1TE161318",
+      "model": "t4l",
+      "name": "T4L",
+      "trim": "Прайм",
+      "color": "Светло-серый",
+      "status": "way",
+      "note": "Калуга / не отгружен",
+      "rrc": 2494000,
+      "salon": "Black"
+    },
+    {
+      "vin": "EDEFD32B5TE164924",
+      "model": "t7",
+      "name": "T7",
+      "trim": "Актив 4WD",
+      "color": "Сине-зелёный",
+      "status": "way",
+      "note": "Калуга / не отгружен",
+      "rrc": 3010000,
+      "salon": "Black"
+    },
+    {
+      "vin": "EDEFD32B2TE165092",
+      "model": "t7",
+      "name": "T7",
+      "trim": "Актив 4WD",
+      "color": "Серый",
+      "status": "way",
+      "note": "Калуга / не отгружен",
+      "rrc": 3010000,
+      "salon": "Black"
+    },
+    {
+      "vin": "EDELB11B4TE165318",
+      "model": "t4l",
+      "name": "T4L",
+      "trim": "1.5T MT Line",
+      "color": "Красный",
+      "status": "way",
+      "note": "Калуга / не отгружен",
+      "salon": "Black"
     }
   ]
 }
