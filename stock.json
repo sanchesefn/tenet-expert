@@ -1,5 +1,5 @@
 {
-  "updated": "18.12.2026 07:26 MSK",
+  "updated": "18.12.2026 17:13 MSK",
   "dealer": "ООО «ЭКСПЕРТ АВТО САМАРА»",
   "cars": [
     {
@@ -604,18 +604,6 @@
       "spec": true
     },
     {
-      "vin": "EDEFD32B7TE149017",
-      "model": "t7",
-      "name": "T7",
-      "trim": "Актив 4WD",
-      "color": "Чёрный",
-      "status": "in",
-      "note": "В салоне · с 26.11.2026",
-      "rrc": 3010000,
-      "taxi": true,
-      "salon": "Black"
-    },
-    {
       "vin": "EDEFD32BXTE151506",
       "model": "t7",
       "name": "T7",
@@ -673,8 +661,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3210000,
       "salon": "Brown",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEFD32B3TE152237",
@@ -686,8 +674,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3210000,
       "salon": "Brown",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEFB32B2TE153174",
@@ -711,8 +699,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3005000,
       "salon": "Black",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEFB32B7TE153235",
@@ -760,8 +748,8 @@
       "note": "В салоне · с 27.11.2026",
       "rrc": 3005000,
       "salon": "Black",
-      "spec": true,
-      "taxi": true
+      "taxi": true,
+      "spec": true
     },
     {
       "vin": "EDEHD24B0TE125271",
@@ -1078,17 +1066,6 @@
       "salon": "Black"
     },
     {
-      "vin": "EDXGB32B9TE155564",
-      "model": "t8",
-      "name": "T8",
-      "trim": "Прайм 5 мест 2WD",
-      "color": "Тёмно-зелёный",
-      "status": "way",
-      "note": "Акулово / не отгружен",
-      "rrc": 3299000,
-      "salon": "Black"
-    },
-    {
       "vin": "EDELB31B1TE161318",
       "model": "t4l",
       "name": "T4L",
@@ -1131,62 +1108,6 @@
       "color": "Красный",
       "status": "in",
       "note": "В салоне · с 14.12.2026",
-      "salon": "Black"
-    },
-    {
-      "vin": "EDXGB32B9TE087461",
-      "model": "t8",
-      "name": "T8",
-      "trim": "Актив 5 мест 2WD",
-      "color": "Чёрный",
-      "status": "way",
-      "note": "Акулово / не отгружен",
-      "rrc": 3099000,
-      "salon": "Black",
-      "taxi": true
-    },
-    {
-      "vin": "EDXGB32B2TE132837",
-      "model": "t8",
-      "name": "T8",
-      "trim": "Актив 5 мест 2WD",
-      "color": "Тёмно-зелёный",
-      "status": "way",
-      "note": "Акулово / не отгружен",
-      "rrc": 3099000,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDXGB32B8TE132809",
-      "model": "t8",
-      "name": "T8",
-      "trim": "Актив 5 мест 2WD",
-      "color": "Тёмно-зелёный",
-      "status": "way",
-      "note": "Акулово / не отгружен",
-      "rrc": 3099000,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDXGB32B4TE141183",
-      "model": "t8",
-      "name": "T8",
-      "trim": "Актив 5 мест 2WD",
-      "color": "Светло-серый",
-      "status": "way",
-      "note": "Акулово / не отгружен",
-      "rrc": 3099000,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDXGB32B9TE141244",
-      "model": "t8",
-      "name": "T8",
-      "trim": "Актив 5 мест 2WD",
-      "color": "Светло-серый",
-      "status": "way",
-      "note": "Акулово / не отгружен",
-      "rrc": 3099000,
       "salon": "Black"
     },
     {
