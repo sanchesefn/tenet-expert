@@ -673,8 +673,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3210000,
       "salon": "Brown",
-      "taxi": true,
-      "spec": true
+      "spec": true,
+      "taxi": true
     },
     {
       "vin": "EDEFD32B3TE152237",
@@ -686,8 +686,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3210000,
       "salon": "Brown",
-      "taxi": true,
-      "spec": true
+      "spec": true,
+      "taxi": true
     },
     {
       "vin": "EDEFB32B2TE153174",
@@ -711,8 +711,8 @@
       "note": "В салоне · с 25.11.2026",
       "rrc": 3005000,
       "salon": "Black",
-      "taxi": true,
-      "spec": true
+      "spec": true,
+      "taxi": true
     },
     {
       "vin": "EDEFB32B7TE153235",
@@ -760,8 +760,8 @@
       "note": "В салоне · с 27.11.2026",
       "rrc": 3005000,
       "salon": "Black",
-      "taxi": true,
-      "spec": true
+      "spec": true,
+      "taxi": true
     },
     {
       "vin": "EDEHD24B0TE125271",
