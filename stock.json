@@ -1,5 +1,5 @@
 {
-  "updated": "21.12.2026 07:37 MSK",
+  "updated": "21.12.2026 17:04 MSK",
   "dealer": "ООО «ЭКСПЕРТ АВТО САМАРА»",
   "cars": [
     {
@@ -66,21 +66,6 @@
       "note": "В салоне · с 31.08.2026",
       "prod": "26.08.2026",
       "rrc": 2344000,
-      "invoice": true,
-      "taxi": true,
-      "spec": true,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDELB31B9TE105966",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Прайм",
-      "color": "Белый",
-      "status": "in",
-      "note": "В салоне · с 31.08.2026",
-      "prod": "26.08.2026",
-      "rrc": 2494000,
       "invoice": true,
       "taxi": true,
       "spec": true,
@@ -252,20 +237,6 @@
       "status": "in",
       "note": "В салоне · с 26.09.2026",
       "rrc": 2344000,
-      "taxi": true,
-      "spec": true,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDEFB32B7TE122342",
-      "model": "t7",
-      "name": "T7",
-      "trim": "Актив",
-      "color": "Серый",
-      "status": "in",
-      "note": "В салоне · с 29.09.2026",
-      "rrc": 2830000,
-      "invoice": true,
       "taxi": true,
       "spec": true,
       "salon": "Black"
@@ -833,18 +804,6 @@
       "taxi": true
     },
     {
-      "vin": "EDELB31B7TE153935",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Актив",
-      "color": "Чёрный",
-      "status": "in",
-      "note": "В салоне · с 27.11.2026",
-      "rrc": 2344000,
-      "salon": "Black",
-      "taxi": true
-    },
-    {
       "vin": "EDXGD34B8TE150394",
       "model": "t8",
       "name": "T8",
@@ -903,18 +862,6 @@
       "taxi": true
     },
     {
-      "vin": "EDELB31B8TE153488",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Актив",
-      "color": "Чёрный",
-      "status": "in",
-      "note": "В салоне · с 30.11.2026",
-      "rrc": 2344000,
-      "salon": "Black",
-      "taxi": true
-    },
-    {
       "vin": "EDELB31B0TE154098",
       "model": "t4l",
       "name": "T4L",
@@ -939,17 +886,6 @@
       "taxi": true
     },
     {
-      "vin": "EDELD31B6TE155315",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Актив 4WD",
-      "color": "Белый",
-      "status": "in",
-      "note": "В салоне · с 30.11.2026",
-      "rrc": 2504000,
-      "salon": "Black"
-    },
-    {
       "vin": "EDXGD34B2TE152934",
       "model": "t8",
       "name": "T8",
@@ -966,8 +902,8 @@
       "name": "T8",
       "trim": "Прайм 7 мест 4WD",
       "color": "Белый",
-      "status": "way",
-      "note": "Калуга · отгружен дилеру 19.12.2026",
+      "status": "in",
+      "note": "В салоне · с 21.12.2026",
       "rrc": 3630000,
       "salon": "Black"
     },
@@ -977,8 +913,8 @@
       "name": "T7",
       "trim": "Прайм",
       "color": "Светло-серый",
-      "status": "way",
-      "note": "Калуга · отгружен дилеру 19.12.2026",
+      "status": "in",
+      "note": "В салоне · с 21.12.2026",
       "rrc": 3005000,
       "salon": "Brown",
       "taxi": true
@@ -992,7 +928,8 @@
       "status": "in",
       "note": "В салоне · с 15.12.2026",
       "rrc": 3010000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDELB31B2TE163661",
@@ -1066,18 +1003,6 @@
       "salon": "Black"
     },
     {
-      "vin": "EDELB31B1TE161318",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Прайм",
-      "color": "Светло-серый",
-      "status": "in",
-      "note": "В салоне · с 14.12.2026",
-      "rrc": 2494000,
-      "salon": "Black",
-      "reserved": true
-    },
-    {
       "vin": "EDEFD32B5TE164924",
       "model": "t7",
       "name": "T7",
@@ -1117,8 +1042,8 @@
       "name": "T7",
       "trim": "Прайм 4WD",
       "color": "Сине-зелёный",
-      "status": "way",
-      "note": "Калуга · отгружен дилеру 19.12.2026",
+      "status": "in",
+      "note": "В салоне · с 21.12.2026",
       "rrc": 3210000,
       "salon": "Black",
       "taxi": true
@@ -1129,8 +1054,8 @@
       "name": "T7",
       "trim": "Прайм 4WD",
       "color": "Сине-зелёный",
-      "status": "way",
-      "note": "Калуга · отгружен дилеру 19.12.2026",
+      "status": "in",
+      "note": "В салоне · с 21.12.2026",
       "rrc": 3210000,
       "salon": "Brown",
       "taxi": true
@@ -1144,7 +1069,8 @@
       "status": "way",
       "note": "Калуга · отгружен дилеру 20.12.2026",
       "rrc": 2344000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDELB31B1TE167930",
@@ -1152,10 +1078,11 @@
       "name": "T4L",
       "trim": "Актив",
       "color": "Белый",
-      "status": "way",
-      "note": "Калуга · отгружен дилеру 19.12.2026",
+      "status": "in",
+      "note": "В салоне · с 21.12.2026",
       "rrc": 2344000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDELB31B5TE168112",
@@ -1163,10 +1090,11 @@
       "name": "T4L",
       "trim": "Актив",
       "color": "Белый",
-      "status": "way",
-      "note": "Калуга · отгружен дилеру 19.12.2026",
+      "status": "in",
+      "note": "В салоне · с 21.12.2026",
       "rrc": 2344000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDELB31B0TE168051",
@@ -1177,7 +1105,8 @@
       "status": "way",
       "note": "Калуга · отгружен дилеру 20.12.2026",
       "rrc": 2344000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDELB31B5TE168109",
@@ -1188,7 +1117,8 @@
       "status": "way",
       "note": "Калуга · отгружен дилеру 20.12.2026",
       "rrc": 2344000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDELB31B1TE168107",
@@ -1199,7 +1129,8 @@
       "status": "way",
       "note": "Калуга · отгружен дилеру 20.12.2026",
       "rrc": 2344000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDELB31B8TE160098",
@@ -1246,7 +1177,8 @@
       "status": "way",
       "note": "Калуга · отгружен дилеру 20.12.2026",
       "rrc": 2494000,
-      "salon": "Black"
+      "salon": "Black",
+      "taxi": true
     },
     {
       "vin": "EDXGD34B6TE158283",
