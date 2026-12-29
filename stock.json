@@ -1,5 +1,5 @@
 {
-  "updated": "29.12.2026 07:27 MSK",
+  "updated": "29.12.2026 17:04 MSK",
   "dealer": "ООО «ЭКСПЕРТ АВТО САМАРА»",
   "cars": [
     {
@@ -57,22 +57,6 @@
       "mpt": true
     },
     {
-      "vin": "EDELB31B0TE106553",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Актив",
-      "color": "Светло-серый",
-      "status": "in",
-      "note": "В салоне · с 31.08.2026",
-      "prod": "26.08.2026",
-      "rrc": 2344000,
-      "invoice": true,
-      "taxi": true,
-      "spec": true,
-      "salon": "Black",
-      "reserved": true
-    },
-    {
       "vin": "EDELB31B4TE104739",
       "model": "t4l",
       "name": "T4L",
@@ -96,30 +80,6 @@
       "status": "in",
       "note": "В салоне · с 06.09.2026",
       "rrc": 3630000,
-      "taxi": true,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDEFB32B7TE114791",
-      "model": "t7",
-      "name": "T7",
-      "trim": "Актив",
-      "color": "Светло-серый",
-      "status": "in",
-      "note": "В салоне · с 15.09.2026",
-      "rrc": 2830000,
-      "taxi": true,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDEFB32B6TE114782",
-      "model": "t7",
-      "name": "T7",
-      "trim": "Актив",
-      "color": "Светло-серый",
-      "status": "in",
-      "note": "В салоне · с 15.09.2026",
-      "rrc": 2830000,
       "taxi": true,
       "salon": "Black"
     },
@@ -250,20 +210,6 @@
       "note": "В салоне · с 17.11.2026",
       "rrc": 3210000,
       "taxi": true,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDEFB32B8TE122298",
-      "model": "t7",
-      "name": "T7",
-      "trim": "Актив",
-      "color": "Серый",
-      "status": "in",
-      "note": "В салоне · с 29.09.2026",
-      "rrc": 2830000,
-      "invoice": true,
-      "taxi": true,
-      "spec": true,
       "salon": "Black"
     },
     {
@@ -474,7 +420,8 @@
       "note": "Калуга · отгружен дилеру 26.10.2026",
       "rrc": 2494000,
       "salon": "Black",
-      "taxi": true
+      "taxi": true,
+      "reserved": true
     },
     {
       "vin": "EDEHD24B7TE098862",
@@ -709,29 +656,6 @@
       "salon": "Black"
     },
     {
-      "vin": "EDEHD24BXTE106209",
-      "model": "t9",
-      "name": "T9",
-      "trim": "Ультра 4WD",
-      "color": "Тёмно-зелёный",
-      "status": "in",
-      "note": "В салоне · с 30.11.2026",
-      "rrc": 4299000,
-      "salon": "Black"
-    },
-    {
-      "vin": "EDXGD34B3TE150433",
-      "model": "t8",
-      "name": "T8",
-      "trim": "Ультра 7 мест 4WD",
-      "color": "Белый",
-      "status": "in",
-      "note": "В салоне · с 29.11.2026",
-      "rrc": 3885000,
-      "salon": "Brown",
-      "spec": true
-    },
-    {
       "vin": "EDEFB32B1TE153246",
       "model": "t7",
       "name": "T7",
@@ -740,18 +664,6 @@
       "status": "in",
       "note": "В салоне · с 29.11.2026",
       "rrc": 3005000,
-      "salon": "Black",
-      "taxi": true
-    },
-    {
-      "vin": "EDELB31B7TE153577",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Актив",
-      "color": "Белый",
-      "status": "in",
-      "note": "В салоне · с 27.11.2026",
-      "rrc": 2344000,
       "salon": "Black",
       "taxi": true
     },
@@ -801,19 +713,6 @@
       "rrc": 3210000,
       "salon": "Black",
       "taxi": true
-    },
-    {
-      "vin": "EDELB31B0TE154098",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "Актив",
-      "color": "Белый",
-      "status": "in",
-      "note": "В салоне · с 30.11.2026",
-      "rrc": 2344000,
-      "salon": "Black",
-      "taxi": true,
-      "reserved": true
     },
     {
       "vin": "EDEFD32B4TE154904",
@@ -965,17 +864,6 @@
       "status": "in",
       "note": "В салоне · с 14.12.2026",
       "rrc": 3010000,
-      "salon": "Black",
-      "taxi": true
-    },
-    {
-      "vin": "EDELB11B4TE165318",
-      "model": "t4l",
-      "name": "T4L",
-      "trim": "1.5T MT Line",
-      "color": "Красный",
-      "status": "in",
-      "note": "В салоне · с 14.12.2026",
       "salon": "Black",
       "taxi": true
     },
