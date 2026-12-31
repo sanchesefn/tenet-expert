@@ -1,4 +1,4 @@
-    const TERMS_DATE = "19.11.2026";
+    const TERMS_DATE = "01.01.2027";
     const KM_CORRIDOR = [
       {model:"T4",trim:"Все",km:"0 / 50",note:""},
       {model:"T4L",trim:"Все",km:"0 / 50",note:""},
@@ -34,41 +34,40 @@
       ]}
     ];
     const TERMS_INV = [
-      {model:"T4L",trim:"Active",price:"2 250 нал, 2 200 ТИ"},
-      {model:"T4L",trim:"Prime",price:"2 250 нал, 2 200 ТИ"},
-      {model:"T4L",trim:"Active 4WD",price:"2 350 нал, 2 250 ТИ"},
-      {model:"T4L",trim:"Prime 4WD",price:"2 450 нал, 2 350 ТИ"},
-      {model:"T7",trim:"Active 2WD",price:"2 500 нал, 2 400 ТИ"},
-      {model:"T7",trim:"Prime 2WD",price:"2 600 нал, 2 500 ТИ"},
-      {model:"T7",trim:"Active 4WD",price:"2 600 нал, 2 500 ТИ"},
-      {model:"T8",trim:"Active 2WD",price:"2 800 нал, 2 700 ТИ"},
-      {model:"T8",trim:"Prime 4WD",price:"3 200 нал, 3 100 ТИ"},
-      {model:"T8",trim:"Ultra 4WD",price:"3 300 нал, 3 200 ТИ"},
-      {model:"T9",trim:"Prime 5 мест 4WD",price:"3 400 нал, 3 300 ТИ"},
-      {model:"T9",trim:"Ultra 5 мест 4WD",price:"3 700 нал, 3 600 ТИ"},
-      {model:"T9",trim:"Ultra 7 мест 4WD",price:"3 800 нал, 3 700 ТИ"},
-      {model:"L4",trim:"Style",price:"2 200 нал, 2 100 ТИ"},
-      {model:"L4",trim:"Elegant",price:"2 350 нал, 2 250 ТИ"},
-      {model:"L6",trim:"Elegant",price:"2 550 нал, 2 450 ТИ"},
-      {model:"L6",trim:"Ultra",price:"2 700 нал, 2 600 ТИ"},
-      {model:"L6",trim:"Ultra 4WD",price:"2 900 нал, 2 800 ТИ"}
+      {model:"T4L",trim:"Актив",price:"2 300 нал, 2 250 ТИ"},
+      {model:"T4L",trim:"Прайм",price:"2 400 нал, 2 350 ТИ"},
+      {model:"T4L",trim:"Актив 4WD",price:"2 500 нал, 2 400 ТИ"},
+      {model:"T4L",trim:"Прайм 4WD",price:"2 600 нал, 2 500 ТИ"},
+      {model:"T7",trim:"Актив 2WD",price:"2 500 нал, 2 400 ТИ"},
+      {model:"T7",trim:"Прайм 2WD",price:"2 600 нал, 2 500 ТИ"},
+      {model:"T7",trim:"Актив 4WD",price:"2 700 нал, 2 600 ТИ"},
+      {model:"T7",trim:"Прайм 4WD",price:"2 900 нал, 2 800 ТИ"},
+      {model:"T8",trim:"Актив 2WD 5 мест",price:"2 850 нал, 2 750 ТИ"},
+      {model:"T8",trim:"Прайм 4WD 7 мест",price:"3 250 нал, 3 150 ТИ"},
+      {model:"T8",trim:"Ультра 4WD 7 мест",price:"3 450 нал, 3 350 ТИ"},
+      {model:"A8",trim:"Ультра 2.0",price:"3 200 нал, 3 100 ТИ"},
+      {model:"T9",trim:"Прайм 5 мест",price:"3 500 нал, 3 400 ТИ"},
+      {model:"T9",trim:"Ультра 5 мест · салон Black/Black",price:"3 800 нал, 3 700 ТИ"},
+      {model:"T9",trim:"Ультра 5 мест · салон Black/Brown",price:"3 850 нал, 3 750 ТИ"},
+      {model:"T9",trim:"Ультра 7 мест",price:"3 900 нал, 3 800 ТИ"}
     ];
     const PANGO_FIX = {
-      t4la:{cash:2250000,ti:2200000},
-      t4lp:{cash:2250000,ti:2200000},
-      t4la4:{cash:2350000,ti:2250000},
-      t4lp4:{cash:2450000,ti:2350000},
+      t4la:{cash:2300000,ti:2250000},
+      t4lp:{cash:2400000,ti:2350000},
+      t4la4:{cash:2500000,ti:2400000},
+      t4lp4:{cash:2600000,ti:2500000},
       t7a:{cash:2500000,ti:2400000},
-      t7p:{cash:2550000,ti:2450000},
-      t7a4:{cash:2600000,ti:2500000},
-      t7p4:{cash:2800000,ti:2700000},
-      t8a:{cash:2800000,ti:2700000},
-      t8p4:{cash:3200000,ti:3100000},
-      t8u4:{cash:3300000,ti:3200000},
-      ta8u:{cash:3100000,ti:3000000},
-      tt9p:{cash:3400000,ti:3300000},
-      tt9u:{cash:3700000,ti:3600000},
-      tt9u7:{cash:3800000,ti:3700000},
+      t7p:{cash:2600000,ti:2500000},
+      t7a4:{cash:2700000,ti:2600000},
+      t7p4:{cash:2900000,ti:2800000},
+      t8a:{cash:2850000,ti:2750000},
+      t8p4:{cash:3250000,ti:3150000},
+      t8u4:{cash:3450000,ti:3350000},
+      ta8u:{cash:3200000,ti:3100000},
+      tt9p:{cash:3500000,ti:3400000},
+      tt9u:{cash:3800000,ti:3700000},
+      tt9ub:{cash:3850000,ti:3750000},
+      tt9u7:{cash:3900000,ti:3800000},
       l4s:{cash:2200000,ti:2100000},
       l4e:{cash:2350000,ti:2250000},
       l6e:{cash:2550000,ti:2450000},
@@ -76,55 +75,87 @@
       l6u4:{cash:2900000,ti:2800000}
     };
     const PANGO_BUNDLE = 150000;
-    /* 20.11.2026: ставки Панго закреплены — 18,4% без комиссий и 15,4% с НСС в теле (с нас). Не возвращать 17,4 / 14,4. */
     const PANGO_RATE_A = 18.4;
     const PANGO_RATE_B = 15.4;
     const PANGO_NSS = 0.0089;
     const PANGO_VIN = {
     };
+    function tplusChoiceOn(){
+      if(typeof TPLUS_CHOICE==="undefined" || !TPLUS_CHOICE.prices) return false;
+      const until=(typeof TPLUS_CHOICE_UNTIL==="string"&&TPLUS_CHOICE_UNTIL)||TPLUS_CHOICE.until||"2026-11-30";
+      try{
+        const ymd=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Samara",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+        return ymd<=until;
+      }catch(e){
+        return new Date(Date.now()+4*3600*1000).toISOString().slice(0,10)<=until;
+      }
+    }
+    function pangoSalonTone(car){
+      if(!car) return "";
+      const id=typeof kmIdFromCar==="function"?kmIdFromCar(car):"";
+      if(id!=="tt9u") return "";
+      const s=String(car.salon||"").toLowerCase().replace(/ё/g,"е");
+      if(s.includes("brown")||s.includes("коричн")||s.includes("черно-корич")) return "brown";
+      return "black";
+    }
+    function pangoModelId(id,car){
+      if(id==="tt9u" && pangoSalonTone(car)==="brown") return "tt9ub";
+      return id;
+    }
     function pangoOf(id){
       const vin=typeof kmVin==="string"?String(kmVin).toUpperCase():"";
+      const car=(typeof STOCK!=="undefined"?STOCK:[]).find(x=>String(x.vin||"").toUpperCase()===vin);
+      const mid=pangoModelId(id,car);
       const vinPrice=(vin && typeof EXCL_FIX!=="undefined" && EXCL_FIX[vin]) || (vin && typeof PANGO_VIN!=="undefined" && PANGO_VIN[vin]) || null;
-      const trimPrice=(typeof PANGO_FIX!=="undefined" && PANGO_FIX[id]) || null;
-      const bg=(typeof termsBgActive==="function" && termsBgActive() && typeof PANGO_BG!=="undefined" && PANGO_BG[id]) || null;
-      if(vinPrice) return pangoBetter(vinPrice, bg);
-      return pangoBetter(trimPrice, bg);
+      const trimPrice=(typeof PANGO_FIX!=="undefined" && PANGO_FIX[mid]) || (typeof PANGO_FIX!=="undefined" && PANGO_FIX[id]) || null;
+      const bg=(typeof termsBgActive==="function" && termsBgActive() && typeof PANGO_BG!=="undefined" && (PANGO_BG[mid]||PANGO_BG[id])) || null;
+      const plus=(typeof tplusChoiceOn==="function" && tplusChoiceOn() && TPLUS_CHOICE.prices[id]) || null;
+      const camp=pangoBetter(bg, plus);
+      if(vinPrice) return pangoBetter(vinPrice, camp);
+      return pangoBetter(trimPrice, camp);
     }
 
-    /* TENET_BG_START 19.11.2026: аналог спеца до 31.12.2026 включительно, Europe/Samara. С 01.01.2027 termsBgActive()=false. */
-    const TERMS_BG_UNTIL = "2026-12-31";
+    /* TENET_BG_START 01.2027: аналог спеца до 31.01.2027 включительно, Europe/Samara. */
+    const TERMS_BG_UNTIL = "2027-01-31";
     const TERMS_BG = [
       {model:"T4L",trim:"1.5T MT Line",price:"2 250 нал, 2 200 ТИ"},
-      {model:"T4L",trim:"Актив 4WD",price:"2 350 нал, 2 250 ТИ"},
-      {model:"T4L",trim:"Прайм 4WD",price:"2 450 нал, 2 350 ТИ"},
-      {model:"T7",trim:"Прайм 2WD",price:"2 550 нал, 2 450 ТИ"},
-      {model:"T7",trim:"Актив 4WD",price:"2 600 нал, 2 500 ТИ"},
-      {model:"T7",trim:"Прайм 4WD",price:"2 800 нал, 2 700 ТИ"},
-      {model:"T8",trim:"Актив 2WD 5 мест",price:"2 800 нал, 2 700 ТИ"},
-      {model:"T8",trim:"Прайм 2WD 5 мест",price:"2 900 нал, 2 800 ТИ"},
-      {model:"T8",trim:"Прайм 4WD 7 мест",price:"3 200 нал, 3 100 ТИ"},
-      {model:"T8",trim:"Ультра 4WD 7 мест",price:"3 300 нал, 3 200 ТИ"},
-      {model:"T9",trim:"Прайм 5 мест",price:"3 400 нал, 3 300 ТИ"},
-      {model:"T9",trim:"Ультра 5 мест",price:"3 700 нал, 3 600 ТИ"},
-      {model:"T9",trim:"Ультра 7 мест",price:"3 800 нал, 3 700 ТИ"}
+      {model:"T4L",trim:"Актив",price:"2 300 нал, 2 250 ТИ"},
+      {model:"T4L",trim:"Прайм",price:"2 400 нал, 2 350 ТИ"},
+      {model:"T4L",trim:"Актив 4WD",price:"2 500 нал, 2 400 ТИ"},
+      {model:"T4L",trim:"Прайм 4WD",price:"2 600 нал, 2 500 ТИ"},
+      {model:"T7",trim:"Актив 4WD",price:"2 700 нал, 2 600 ТИ"},
+      {model:"T7",trim:"Прайм 2WD",price:"2 600 нал, 2 500 ТИ"},
+      {model:"T7",trim:"Прайм 4WD",price:"2 900 нал, 2 800 ТИ"},
+      {model:"T8",trim:"Актив 2WD 5 мест",price:"2 850 нал, 2 750 ТИ"},
+      {model:"T8",trim:"Прайм 2WD 5 мест",price:"2 950 нал, 2 850 ТИ"},
+      {model:"T8",trim:"Прайм 4WD 7 мест",price:"3 250 нал, 3 150 ТИ"},
+      {model:"T8",trim:"Ультра 4WD 7 мест",price:"3 450 нал, 3 350 ТИ"},
+      {model:"T9",trim:"Прайм 5 мест",price:"3 500 нал, 3 400 ТИ"},
+      {model:"T9",trim:"Ультра 5 мест · салон Black/Black",price:"3 800 нал, 3 700 ТИ"},
+      {model:"T9",trim:"Ультра 5 мест · салон Black/Brown",price:"3 850 нал, 3 750 ТИ"},
+      {model:"T9",trim:"Ультра 7 мест",price:"3 900 нал, 3 800 ТИ"},
+      {model:"A8",trim:"Ультра 2.0",price:"3 200 нал, 3 100 ТИ"}
     ];
     const PANGO_BG = {
-      t4lmt:{cash:2250000,ti:2200000},/*ИП 3164/И 23.12.2026*/
-      t4la4:{cash:2350000,ti:2250000},
-      t4lp4:{cash:2450000,ti:2350000},
-      t7p:{cash:2550000,ti:2450000},
-      t7a4:{cash:2600000,ti:2500000},
-      t7p4:{cash:2800000,ti:2700000},
-      t8a:{cash:2800000,ti:2700000},
-      t8p:{cash:2900000,ti:2800000},
-      t8p4:{cash:3200000,ti:3100000},
-      t8u4:{cash:3300000,ti:3200000},
-      tt9p:{cash:3400000,ti:3300000},
-      tt9u:{cash:3700000,ti:3600000},
-      tt9u7:{cash:3800000,ti:3700000}
+      t4lmt:{cash:2250000,ti:2200000},
+      t4la:{cash:2300000,ti:2250000},
+      t4lp:{cash:2400000,ti:2350000},
+      t4la4:{cash:2500000,ti:2400000},
+      t4lp4:{cash:2600000,ti:2500000},
+      t7a4:{cash:2700000,ti:2600000},
+      t7p:{cash:2600000,ti:2500000},
+      t7p4:{cash:2900000,ti:2800000},
+      t8a:{cash:2850000,ti:2750000},
+      t8p:{cash:2950000,ti:2850000},
+      t8p4:{cash:3250000,ti:3150000},
+      t8u4:{cash:3450000,ti:3350000},
+      tt9p:{cash:3500000,ti:3400000},
+      tt9u:{cash:3800000,ti:3700000},
+      tt9ub:{cash:3850000,ti:3750000},
+      tt9u7:{cash:3900000,ti:3800000},
+      ta8u:{cash:3200000,ti:3100000}
     };
     function termsBgActive(){
-      /* Until 2026-12-31 inclusive, Europe/Samara (UTC+4, no DST). */
       try{
         const ymd=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Samara",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
         return ymd<=TERMS_BG_UNTIL;
@@ -141,7 +172,7 @@
       if(!car || typeof termsBgActive!=="function" || !termsBgActive() || typeof PANGO_BG==="undefined") return false;
       const t=String(car.trim||"").toLowerCase();
       if(t.includes("престиж")||t.includes("prestige")) return false;
-      const id=typeof kmIdFromCar==="function"?kmIdFromCar(car):"";
+      const id=pangoModelId(typeof kmIdFromCar==="function"?kmIdFromCar(car):"", car);
       return !!(id && PANGO_BG[id]);
     }
     function isPangoPlus(car){
@@ -157,7 +188,7 @@
     }
     /* TENET_BG_END */
 
-    /* TPLUS_CHOICE_START 20.11.2026: аналог «Без границ» для TENET PLUS. Цена = спец T+, нал и ТИ. До 31.12.2026 включительно, Europe/Samara. С 01.01.2027 tplusChoiceOn()=false. */
+    /* TPLUS_CHOICE_START 24.11.2026: «Выбор» = спец T+, нал и ТИ. До 31.12.2026 включительно, Europe/Samara. С 01.01.2027 tplusChoiceOn()=false. */
     const TPLUS_CHOICE_UNTIL = "2026-12-31";
     const TPLUS_CHOICE = {
       label:"TENET Plus Выбор",
@@ -173,41 +204,36 @@
     /* TPLUS_CHOICE_END */
 
     const TERMS_PRIO = [
-      {model:"T4",vin:"EDEEB31B8TE003261",trim:"Прайм",year:"2026",color:"Светло-серый",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T8",vin:"EDXGD34B5TE095631",trim:"Прайм 7 мест 4WD",year:"2026",color:"Чёрный",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T8",vin:"EDXGD34B8TE095347",trim:"Прайм 7 мест 4WD",year:"2026",color:"Белый",extra:"продана 27.11",pay:1000,kmTi:0,kmCash:50},
-      {model:"T7",vin:"EDEFB32BXTE100707",trim:"Актив",year:"2026",color:"Белый",extra:"продана 26.11",pay:1000,kmTi:0,kmCash:50},
-      {model:"T7",vin:"EDEFB32B8TE099203",trim:"Прайм",year:"2026",color:"Белый",extra:"продана 28.11",pay:1000,kmTi:0,kmCash:50},
       {model:"T7",vin:"EDEFB32B8TE105355",trim:"Актив",year:"2026",color:"Белый",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T7",vin:"EDXFD32B2TE042710",trim:"Актив 4WD",year:"2026",color:"Белый",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T8",vin:"EDXGB32B8TE110275",trim:"Прайм 5 мест 2WD",year:"2026",color:"Чёрный",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T8",vin:"EDXGB32B1TE110196",trim:"Прайм 5 мест 2WD",year:"2026",color:"Белый",extra:"",pay:1000,kmTi:0,kmCash:50},
+      {model:"T7",vin:"EDEFB32B6TE114782",trim:"Актив",year:"2026",color:"Светло-серый",extra:"",pay:1000,kmTi:0,kmCash:50},
+      {model:"T7",vin:"EDEFB32B7TE114791",trim:"Актив",year:"2026",color:"Светло-серый",extra:"",pay:1000,kmTi:0,kmCash:50},
       {model:"T8",vin:"EDXGB32B0TE089261",trim:"Актив 5 мест 2WD",year:"2026",color:"Светло-серый",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T7",vin:"EDEFD32B1TE101190",trim:"Прайм 4WD",year:"2026",color:"Белый",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T7",vin:"EDEFD32B5TE102522",trim:"Прайм 4WD",year:"2026",color:"Белый",extra:"",pay:1000,kmTi:0,kmCash:50},
-      {model:"T7",vin:"EDEFB32B2TE105500",trim:"Актив",year:"2026",color:"Чёрный",extra:"",pay:1000,kmTi:0,kmCash:50}
+      {model:"T8",vin:"EDXGB32B1TE110196",trim:"Прайм 5 мест 2WD",year:"2026",color:"Белый",extra:"",pay:1000,kmTi:0,kmCash:50},
+      {model:"T8",vin:"EDXGB32B8TE110275",trim:"Прайм 5 мест 2WD",year:"2026",color:"Чёрный",extra:"",pay:1000,kmTi:0,kmCash:50},
+      {model:"T8",vin:"EDXGD34B8TE095641",trim:"Прайм 7 мест 4WD",year:"2026",color:"Чёрный",extra:"",pay:1000,kmTi:0,kmCash:50}
     ];
     const KM_MODELS = [
       {id:"t4p",brand:"TENET",name:"T4 Prime 2025",stock:"t4",rrc:2449000,dealer:2369000,ti:100000,tiBack:80000,cr:0,crBack:0,bonus:0.03,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
       {id:"t4lmt",brand:"TENET",name:"T4L МТ",stock:"t4l",rrc:2149000,dealer:2099000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0,vat:1.22,fee:0,kmMin:0,kmMax:0,prioMin:0,prioMax:0,noKM:true},
-      {id:"t4la",brand:"TENET",name:"T4L Active",stock:"t4l",rrc:2344000,dealer:2249000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0,vat:1.22,fee:0.04,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t4lp",brand:"TENET",name:"T4L Prime",stock:"t4l",rrc:2494000,dealer:2404000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0,vat:1.22,fee:0.04,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t4la4",brand:"TENET",name:"T4L Active 4WD",stock:"t4l",rrc:2504000,dealer:2409000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t4lp4",brand:"TENET",name:"T4L Prime 4WD",stock:"t4l",rrc:2670000,dealer:2580000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t4la",brand:"TENET",name:"T4L Active",stock:"t4l",rrc:2359000,dealer:2264000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0,vat:1.22,fee:0.04,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t4lp",brand:"TENET",name:"T4L Prime",stock:"t4l",rrc:2509000,dealer:2414000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0,vat:1.22,fee:0.04,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t4la4",brand:"TENET",name:"T4L Active 4WD",stock:"t4l",rrc:2549000,dealer:2454000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.06,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t4lp4",brand:"TENET",name:"T4L Prime 4WD",stock:"t4l",rrc:2699000,dealer:2604000,ti:0,tiBack:0,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.06,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
       {id:"t7a",brand:"TENET",name:"T7 Active 2WD",stock:"t7",rrc:2830000,dealer:2690000,ti:150000,tiBack:110000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.03,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t7p",brand:"TENET",name:"T7 Prime 2WD",stock:"t7",rrc:3005000,dealer:2860000,ti:200000,tiBack:150000,cr:50000,crBack:30000,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t7a4",brand:"TENET",name:"T7 Active 4WD",stock:"t7",rrc:3010000,dealer:2880000,ti:130000,tiBack:90000,cr:50000,crBack:30000,bonus:0,vat:1.22,fee:0.03,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t7p",brand:"TENET",name:"T7 Prime 2WD",stock:"t7",rrc:3005000,dealer:2860000,ti:180000,tiBack:120000,cr:50000,crBack:50000,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t7a4",brand:"TENET",name:"T7 Active 4WD",stock:"t7",rrc:3010000,dealer:2880000,ti:150000,tiBack:105000,cr:50000,crBack:30000,bonus:0,vat:1.22,fee:0.03,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
       {id:"t7p4",brand:"TENET",name:"T7 Prime 4WD",stock:"t7",rrc:3210000,dealer:3065000,ti:150000,tiBack:110000,cr:50000,crBack:30000,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
       {id:"t8a",brand:"TENET",name:"T8 Active 2WD",stock:"t8",rrc:3099000,dealer:2999000,ti:200000,tiBack:150000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t8p",brand:"TENET",name:"T8 Prime 2WD",stock:"t8",rrc:3299000,dealer:3149000,ti:200000,tiBack:150000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t8p4",brand:"TENET",name:"T8 Prime 4WD",stock:"t8",rrc:3630000,dealer:3465000,ti:150000,tiBack:100000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"t8u4",brand:"TENET",name:"T8 Ultra 4WD",stock:"t8",rrc:3885000,dealer:3705000,ti:150000,tiBack:100000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t8p",brand:"TENET",name:"T8 Prime 2WD",stock:"t8",rrc:3329000,dealer:3179000,ti:200000,tiBack:150000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t8p4",brand:"TENET",name:"T8 Prime 4WD",stock:"t8",rrc:3660000,dealer:3495000,ti:150000,tiBack:100000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"t8u4",brand:"TENET",name:"T8 Ultra 4WD",stock:"t8",rrc:3915000,dealer:3735000,ti:150000,tiBack:100000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
       {id:"ta8p",brand:"TENET",name:"A8 Prime 1.6",stock:"ta8",rrc:2999000,dealer:2874000,ti:100000,tiBack:70000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
       {id:"ta8u",brand:"TENET",name:"A8 Ultra 2.0",stock:"ta8",rrc:3499000,dealer:3354000,ti:100000,tiBack:70000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"tt9p",brand:"TENET",name:"T9 Prime 5-seat",stock:"tt9",rrc:3949000,dealer:3799000,ti:200000,tiBack:130000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"tt9u",brand:"TENET",name:"T9 Ultra 5-seat",stock:"tt9",rrc:4299000,dealer:4099000,ti:200000,tiBack:130000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"tt9u7",brand:"TENET",name:"T9 Ultra 7-seat",stock:"tt9",rrc:4449000,dealer:4199000,ti:200000,tiBack:150000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
-      {id:"tt9s7",brand:"TENET",name:"T9 Prestige 7-seat",stock:"tt9",rrc:4649000,dealer:4299000,ti:200000,tiBack:150000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"tt9p",brand:"TENET",name:"T9 Prime 5-seat",stock:"tt9",rrc:3979000,dealer:3829000,ti:200000,tiBack:130000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"tt9u",brand:"TENET",name:"T9 Ultra 5-seat · Black/Black",stock:"tt9",rrc:4329000,dealer:4129000,ti:200000,tiBack:130000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50,kmHide:true},
+      {id:"tt9ub",brand:"TENET",name:"T9 Ultra 5-seat · Black/Brown",stock:"tt9",rrc:4349000,dealer:4149000,ti:200000,tiBack:130000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50,kmHide:true},
+      {id:"tt9u7",brand:"TENET",name:"T9 Ultra 7-seat",stock:"tt9",rrc:4479000,dealer:4229000,ti:200000,tiBack:150000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
+      {id:"tt9s7",brand:"TENET",name:"T9 Prestige 7-seat",stock:"tt9",rrc:4699000,dealer:4349000,ti:200000,tiBack:150000,cr:0,crBack:0,bonus:0.02,vat:1.22,fee:0.01,kmMin:0,kmMax:50,prioMin:0,prioMax:50},
       {id:"t9p",brand:"CHERY",name:"Tiggo 9 Prime 4WD",stock:"t9",rrc:4335000,dealer:3895000,ti:300000,tiBack:250000,cr:0,crBack:0,bonus:0.02,vat:1.2,fee:0.02,kmMin:-30,kmMax:0,prioMin:0,prioMax:0},
       {id:"t9u",brand:"CHERY",name:"Tiggo 9 Ultra 4WD",stock:"t9",rrc:4640000,dealer:4200000,ti:200000,tiBack:150000,cr:200000,crBack:0,bonus:0.02,vat:1.2,fee:0.02,kmMin:-30,kmMax:0,prioMin:0,prioMax:0},
       {id:"a8a",brand:"CHERY",name:"Arrizo 8 Active",stock:"a8",rrc:2865000,dealer:2649000,ti:250000,tiBack:230000,cr:0,crBack:0,bonus:0.02,vat:1.2,fee:0.02,kmMin:-30,kmMax:0,prioMin:0,prioMax:0},
@@ -222,7 +248,7 @@
     ];
 
 
-    const PRIO_VINS = new Set(["EDEEB31B8TE003261", "EDXGD34B5TE095631", "EDXGD34B8TE095347", "EDEFB32BXTE100707", "EDEFB32B8TE099203", "EDEFB32B8TE105355", "EDXFD32B2TE042710", "EDXGB32B8TE110275", "EDXGB32B1TE110196", "EDXGB32B0TE089261", "EDEFD32B1TE101190", "EDEFD32B5TE102522", "EDEFB32B2TE105500"]);
+    const PRIO_VINS = new Set(["EDEFB32B8TE105355", "EDEFB32B6TE114782", "EDEFB32B7TE114791", "EDXGB32B0TE089261", "EDXGB32B1TE110196", "EDXGB32B8TE110275", "EDXGD34B8TE095641"]);
     const KM_DC_DEF = 100000;
     const KM_MGR_OVR = {/*km-mgr 28.11.2026*/
       managers:["Бикулов","Назарян","Ковалева"],
@@ -233,18 +259,22 @@
       }
     };
     const KM_BANKS = [
-      {id:"sber", name:"Сбер", fee:30000},
-      {id:"sovcom", name:"Совкомбанк", fee:30000},
-      {id:"alfa", name:"Альфа", fee:30000},
-      {id:"tbank", name:"Т-Банк", fee:30000}
+      {id:"sber", name:"Сбер", fee:130000},
+      {id:"sovcom", name:"Совкомбанк", fee:0},
+      {id:"alfa", name:"Альфа", fee:130000},
+      {id:"tbank", name:"Т-Банк", fee:130000},
+      {id:"vtb", name:"ВТБ", fee:130000},
+      {id:"otp", name:"ОТП", fee:130000}
     ];
     const KM_BANK_MONTHS = {
-      sber:[12,24,36,48,60,72,84,96,108,120],
+      sber:[12,24,36,48,60,72,84],
       sovcom:[12,24,36,48,60,72,84],
       alfa:[12,24,36,48,60,72,84,96],
-      tbank:[12,24,36,48,60,72,84,96]
+      otp:[12,24,36,48,60,72,84,96],
+      tbank:[12,24,36,48,60,72,84,96],
+      vtb:[12,24,36,48,60,72,84]
     };
-    const KM_BANK_RATES = {/*ИП 2641/И от 30.10.2026 TENET ФИНАНС (с 02.11.2026; ВТБ — с 06.11.2026); a8 = CHERY Tiggo 9/Arrizo 8 без изменений*/
+    const KM_BANK_RATES = {/*ИП 3172/И от 22.12.2026 TENET ФИНАНС (базовые ставки с 04.12.2026 + T4L MT с 23–28.12.2026; предыдущее ИП 3059/И); a8 = CHERY Tiggo 9/Arrizo 8 без изменений; null = «-» в ИП (нет такого срока)*/
       sber:{
         t4l_t7:{
           80:[0.01,0.01,0.01,0.01,0.01,0.01,0.01,1.20,2.80,4.80],
@@ -333,8 +363,8 @@
           40:[0.01,2.70,5.70,7.60,8.90,9.40,10.00],
           30:[0.01,4.50,7.00,8.80,9.80,10.20,11.00],
           20:[0.01,6.70,8.70,10.40,11.20,12.00,12.00],
-          10:[1.90,8.10,9.70,11.70,11.80,12.50,12.50],
-          0:[4.10,9.40,10.50,13.10,12.80,13.30,13.30]
+          10:[1.90,8.10,9.70,11.70,11.80,12.50,null],
+          0:[4.10,9.40,10.50,13.10,12.80,13.30,null]
         },
         t4_t8:{
           80:[0.01,0.01,0.01,0.01,0.01,2.40,3.10],
@@ -344,8 +374,8 @@
           40:[0.01,5.10,7.80,8.75,10.60,10.60,11.10],
           30:[0.01,5.90,9.30,10.20,11.00,11.20,11.90],
           20:[3.80,7.90,10.10,11.90,12.20,12.80,12.70],
-          10:[4.90,9.85,11.10,12.55,12.80,13.20,13.20],
-          0:[6.50,10.85,12.00,13.10,13.30,13.60,13.60]
+          10:[4.90,9.85,11.10,12.55,12.80,13.20,null],
+          0:[6.50,10.85,12.00,13.10,13.30,13.60,null]
         },
         a8:{
           80:[0.01,0.01,0.01,0.70,2.60,4.80,5.00],
@@ -366,8 +396,8 @@
           40:[1.85,8.85,10.40,12.40,13.00,14.00,14.10],
           30:[4.75,10.30,11.10,13.30,13.85,14.55,14.65],
           20:[7.55,11.80,13.50,14.65,14.80,15.55,15.40],
-          10:[9.15,12.90,14.05,15.00,15.30,16.00,16.00],
-          0:[10.00,13.80,14.65,15.55,15.80,16.45,16.45]
+          10:[9.15,12.90,14.05,15.00,15.30,16.00,null],
+          0:[10.00,13.80,14.65,15.55,15.80,16.45,null]
         },
         tt9:{
           80:[0.01,0.01,0.01,0.01,0.01,2.40,3.10],
@@ -377,8 +407,8 @@
           40:[0.01,5.10,7.80,8.75,10.60,10.60,11.10],
           30:[0.01,5.90,9.30,10.20,11.00,11.20,11.90],
           20:[3.80,7.90,10.10,11.90,12.20,12.80,12.70],
-          10:[4.90,9.85,11.10,12.55,12.80,13.20,13.20],
-          0:[6.50,10.85,12.00,13.10,13.30,13.60,13.60]
+          10:[4.90,9.85,11.10,12.55,12.80,13.20,null],
+          0:[6.50,10.85,12.00,13.10,13.30,13.60,null]
         },
         plusL6:{
           80:[0.01,0.01,0.01,0.01,0.01,0.01,0.01],
@@ -421,7 +451,7 @@
           60:[0.01,0.01,3.80,6.00,7.50,8.90,9.70,11.10],
           50:[0.01,2.30,6.60,8.30,9.50,10.60,11.30,12.30],
           40:[0.01,5.00,8.40,9.90,10.90,11.90,12.40,13.40],
-          30:[2.20,7.10,10.10,11.30,12.20,13.00,13.40,14.20],
+          30:[2.20,7.10,10.10,11.30,12.20,13.10,13.40,14.20],
           20:[3.90,8.90,11.40,12.40,13.20,13.90,14.30,15.00],
           10:[5.90,10.20,12.30,13.30,13.90,14.60,14.90,15.50],
           0:[5.90,10.20,12.30,13.30,13.90,14.60,14.90,15.50]
@@ -480,6 +510,63 @@
           20:[0.01,5.10,8.70,10.20,11.20,12.30,13.00,14.10],
           10:[2.00,6.90,10.00,11.30,12.20,13.20,13.80,14.80],
           0:[2.00,6.90,10.00,11.30,12.20,13.20,13.80,14.80]
+        }
+      },
+      otp:{/*ИП 3059/И, АО «ОТП БАНК», TENET Директ, с 04.12.2026; 12–96 мес; без прочерков; Chery и T+ в ИП нет*/
+        t4l_t7:{
+          80:[0.01,0.01,0.01,0.01,0.01,0.01,1.80,2.50],
+          70:[0.01,0.01,0.01,1.00,2.20,2.50,3.00,3.00],
+          60:[0.01,0.01,2.20,3.00,5.00,5.50,5.80,6.50],
+          50:[0.01,0.50,3.00,5.00,6.50,7.00,7.50,7.90],
+          40:[0.01,2.20,5.50,7.30,8.00,9.40,10.00,10.60],
+          30:[0.01,4.20,6.00,8.00,9.10,9.90,10.70,11.60],
+          20:[0.01,5.60,8.00,9.40,10.20,11.10,11.50,12.60],
+          10:[0.01,6.70,8.90,10.50,11.00,11.80,12.30,12.80],
+          0:[2.00,8.00,9.70,12.00,11.80,12.30,12.70,13.10]
+        },
+        t4_t8:{
+          80:[0.01,0.01,0.01,0.01,0.01,0.01,0.01,3.70],
+          70:[0.01,0.01,0.01,0.01,0.01,2.50,3.80,7.20],
+          60:[0.01,0.01,2.90,3.00,5.30,6.50,7.80,9.60],
+          50:[0.01,0.01,3.50,6.50,8.10,9.50,10.10,11.00],
+          40:[0.01,1.50,6.30,8.50,10.50,11.50,12.00,12.80],
+          30:[0.01,4.50,8.30,10.20,12.00,12.50,13.10,13.55],
+          20:[0.01,6.50,9.70,11.50,12.80,13.50,13.80,14.35],
+          10:[0.01,8.00,11.00,12.50,13.50,14.10,14.30,14.90],
+          0:[6.10,10.70,12.20,13.40,14.30,14.70,14.80,14.90]
+        },
+        tt9:{
+          80:[0.01,0.01,0.01,0.01,0.01,0.01,0.01,3.70],
+          70:[0.01,0.01,0.01,0.01,0.01,2.50,3.80,7.20],
+          60:[0.01,0.01,2.90,3.00,5.30,6.50,7.80,9.60],
+          50:[0.01,0.01,3.50,6.50,8.10,9.50,10.10,11.00],
+          40:[0.01,1.50,6.30,8.50,10.50,11.50,12.00,12.80],
+          30:[0.01,4.50,8.30,10.20,12.00,12.50,13.10,13.55],
+          20:[0.01,6.50,9.70,11.50,12.80,13.50,13.80,14.35],
+          10:[0.01,8.00,11.00,12.50,13.50,14.10,14.30,14.90],
+          0:[6.10,10.70,12.20,13.40,14.30,14.70,14.80,14.90]
+        },
+        ta8:{
+          80:[0.01,0.01,0.90,3.30,5.30,6.30,7.30,7.90],
+          70:[0.01,1.40,4.90,6.90,8.40,9.20,9.80,10.50],
+          60:[0.01,4.60,7.60,8.50,10.10,10.70,11.20,12.10],
+          50:[0.01,6.20,9.40,10.50,10.50,12.20,12.80,13.20],
+          40:[1.70,8.30,10.00,11.80,12.20,13.10,13.60,13.60],
+          30:[3.90,10.00,11.70,12.70,13.00,13.40,13.90,14.20],
+          20:[5.60,11.00,12.50,13.40,13.50,14.00,14.40,14.70],
+          10:[7.00,11.80,13.20,13.90,14.20,14.50,14.80,15.20],
+          0:[8.10,12.50,13.70,14.50,15.00,15.00,15.20,15.40]
+        },
+        plusL6:{/*Tenet Plus Директ, АО «ОТП БАНК», с 04.12.2026; pt411u*/
+          80:[0.01,0.01,0.01,0.01,0.01,0.01,0.50,1.00],
+          70:[0.01,0.01,0.01,0.01,1.50,2.80,3.60,4.20],
+          60:[0.01,0.01,0.01,1.90,3.90,4.90,6.00,6.00],
+          50:[0.01,0.01,2.30,3.80,5.00,7.10,7.10,8.60],
+          40:[0.01,0.01,3.80,6.10,7.10,8.50,9.30,9.20],
+          30:[0.01,2.20,5.20,7.00,7.70,8.50,9.60,10.20],
+          20:[0.01,3.80,6.50,8.10,8.60,9.70,10.40,10.90],
+          10:[0.01,4.80,7.50,8.40,9.40,9.90,10.70,11.00],
+          0:[0.01,6.00,8.20,9.00,10.10,11.00,11.60,12.00]
         }
       },
       tbank:{
@@ -593,14 +680,14 @@
           10:[6.30,11.20,13.80,14.50,15.30,15.80,16.00]
         },
         tt9:{
-          80:[0.01,0.01,0.01,0.01,0.01,0.70,2.50],
-          70:[0.01,0.01,0.01,2.10,4.50,6.20,7.20],
-          60:[0.01,0.01,3.00,5.90,7.70,8.90,9.70],
-          50:[0.01,1.30,6.00,8.30,9.70,10.60,11.20],
-          40:[0.01,4.10,7.90,9.80,11.00,11.70,12.20],
-          30:[0.01,6.20,9.30,10.90,12.00,12.50,13.30],
-          20:[0.01,7.70,10.40,12.00,12.80,13.50,14.10],
-          10:[2.00,8.80,11.50,13.00,13.70,14.30,14.80]
+          80:[0.01,0.01,0.01,0.01,0.50,2.70,4.30],
+          70:[0.01,0.01,0.01,3.70,6.00,7.40,8.50],
+          60:[0.01,0.01,4.40,7.10,8.80,9.90,10.70],
+          50:[0.01,2.70,7.10,9.20,10.50,11.30,12.00],
+          40:[0.01,5.30,8.80,10.60,11.70,12.50,13.00],
+          30:[0.01,7.20,10.10,11.80,12.80,13.50,14.00],
+          20:[1.20,8.60,11.30,12.80,13.80,14.30,14.80],
+          10:[3.20,9.60,12.00,13.50,14.50,15.00,15.30]
         }
       }
     };
@@ -609,8 +696,8 @@
       const s=(m&&m.stock)||"";
       if(s==="t4l"||s==="t7"||s==="t7l") return "t4l_t7";
       if(s==="t4"||s==="t8") return "t4_t8";
-      if(s==="tt9") return "tt9";/*ИП 2641/И: TENET T9*/
-      if(s==="ta8") return "ta8";/*ИП 2641/И: TENET A8*/
+      if(s==="tt9") return "tt9";/*ИП 3059/И: TENET T9*/
+      if(s==="ta8") return "ta8";/*ИП 3059/И: TENET A8*/
       if(s==="a8"||s==="t9") return "a8";
       if(s==="pl4") return "plusL4";
       if(s==="pl6") return "plusL6";
