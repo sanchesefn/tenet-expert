@@ -1,5 +1,5 @@
 {
-  "updated": "31.12.2026 07:35 MSK",
+  "updated": "01.01.2027 07:31 MSK",
   "dealer": "ООО «ЭКСПЕРТ АВТО САМАРА»",
   "cars": [
     {
@@ -420,8 +420,7 @@
       "note": "В салоне · с 28.10.2026",
       "rrc": 2494000,
       "salon": "Black",
-      "taxi": true,
-      "reserved": true
+      "taxi": true
     },
     {
       "vin": "EDEHD24B7TE098862",
@@ -494,8 +493,7 @@
       "note": "В салоне · с 26.11.2026",
       "rrc": 3010000,
       "taxi": true,
-      "salon": "Black",
-      "reserved": true
+      "salon": "Black"
     },
     {
       "vin": "EDEFD32B4TE152246",
@@ -877,8 +875,7 @@
       "note": "В салоне · с 21.12.2026",
       "rrc": 3210000,
       "salon": "Black",
-      "taxi": true,
-      "reserved": true
+      "taxi": true
     },
     {
       "vin": "EDEFD32B9TE167664",
